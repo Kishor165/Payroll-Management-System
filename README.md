@@ -49,7 +49,6 @@ A **Payroll Management System** is a web-based application designed to manage em
    ```
 
 2. Open the project in your preferred IDE.
-
 3. Configure the MySQL database and update the database connection settings.
 4. Create the required database and tables using your SQL scripts.
 5. Install the required dependencies and configure the backend.
