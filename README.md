@@ -8,7 +8,6 @@ A **Payroll Management System** is a web-based application designed to manage em
 - **View Employees:** Display employee details and payroll information.
 - **Update Employee Details:** Modify employee and salary information.
 - **Delete Employee Records:** Remove employee records when required.
-- 
 - **Payroll Management:** Manage basic salary, allowances, deductions, and net salary.
 - 
 - **Input Validation:** Validate user inputs to maintain data consistency.
