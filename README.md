@@ -53,7 +53,6 @@ A **Payroll Management System** is a web-based application designed to manage em
 3. Configure the MySQL database and update the database connection settings.
 4. Create the required database and tables using your SQL scripts.
 5. Install the required dependencies and configure the backend.
-
 6. Run the application using the instructions for your chosen technology stack.
 
 7. Open the application in your browser or access the configured application URL.
