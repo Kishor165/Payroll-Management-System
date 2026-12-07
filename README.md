@@ -29,7 +29,6 @@ A **Payroll Management System** is a web-based application designed to manage em
 - Restrict access to authorized users.
 - 
 ### 2. Employee Management
-
 - Create employee records.
 - View employee details.
 - Update employee information.
