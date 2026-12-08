@@ -39,7 +39,6 @@ A **Payroll Management System** is a web-based application designed to manage em
   
 ## ⚙️ Installation and Setup
 1. Clone this repository:
-
    ```bash
    git clone https://github.com/YOUR-USERNAME/Payroll-Management-System.git
    ```
