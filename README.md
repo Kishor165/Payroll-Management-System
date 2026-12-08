@@ -21,6 +21,7 @@ A **Payroll Management System** is a web-based application designed to manage em
 ## 📋 Modules
 
 ### 1. User Authentication
+
 - User registration and sign-in.
 - Validate login credentials.
 - Restrict access to authorized users.
