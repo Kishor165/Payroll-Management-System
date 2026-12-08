@@ -54,7 +54,6 @@ A **Payroll Management System** is a web-based application designed to manage em
 The application may include the following tables:
 
 - **users** — stores user registration and authentication details.
-- 
 - **employees** — stores employee ID, name, department, designation, and contact information.
 - 
 - **payroll** — stores salary, allowances, deductions, and net salary details.
