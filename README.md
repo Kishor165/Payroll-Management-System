@@ -6,7 +6,6 @@ A **Payroll Management System** is a web-based application designed to manage em
 
 - **User Sign Up:** Register new users to access the system.
 - **User Sign In:** Authenticate registered users.
-- 
 - **Employee Management:** Add new employee records.
 - 
 - **View Employees:** Display employee details and payroll information.
